@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b0b0f" />
+    <title>Studio Atlas — Creative Development</title>
+    <meta name="description" content="Turning ideas into intelligent digital experiences. Websites, apps, AI, and automation." />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/assets/css/reset.css" />
+    <link rel="stylesheet" href="/assets/css/theme.css" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <!-- Navigation / Theme Toggle -->
+      <header class="nav">
+        <div class="nav__brand">Studio Atlas</div>
+        <nav class="nav__links">
+          <a href="#about">About</a>
+          <a href="#expertise">Expertise</a>
+          <a href="#team">Team</a>
+          <a href="#projects">Projects</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button id="themeToggle" class="btn btn--ghost" aria-label="Toggle theme">
+          <span class="icon-sun"></span>
+          <span class="icon-moon"></span>
+        </button>
+      </header>
+
+      <!-- Hero -->
+      <section id="hero" class="section hero">
+        <canvas id="heroCanvas" aria-hidden="true"></canvas>
+        <div class="hero__content">
+          <h1 class="hero__title">Turning Ideas into Intelligent Digital Experiences.</h1>
+          <p class="hero__subtitle">We design and build elegant products across web, mobile, and AI — with precision, creativity, and intention.</p>
+          <div class="hero__cta">
+            <a href="#contact" class="btn btn--primary btn--magnetic">Let’s Build Together</a>
+          </div>
+        </div>
+        <div class="scroll-indicator" aria-hidden="true">
+          <span></span>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about" class="section about" data-parallax-bg>
+        <div class="container">
+          <div class="section__header">
+            <h2>About the Team</h2>
+            <p>We combine design sensitivity with engineering rigor to deliver premium digital experiences.</p>
+          </div>
+          <div class="about__grid">
+            <div class="about__copy">
+              <p>We believe in the balance of form and function. Every interaction is purposeful, every detail intentional, every system designed for longevity.</p>
+              <p>Our work spans websites, applications, AI solutions, and automation systems. We iterate with care and ship with confidence.</p>
+            </div>
+            <div class="about__timeline">
+              <div class="timeline">
+                <div class="timeline__item" data-animate>
+                  <div class="dot"></div>
+                  <div class="line"></div>
+                  <h3>Precision</h3>
+                  <p>Clarity in design, discipline in engineering.</p>
+                </div>
+                <div class="timeline__item" data-animate>
+                  <div class="dot"></div>
+                  <div class="line"></div>
+                  <h3>Creativity</h3>
+                  <p>Elegant ideas expressed with restraint.</p>
+                </div>
+                <div class="timeline__item" data-animate>
+                  <div class="dot"></div>
+                  <div class="line"></div>
+                  <h3>Intelligence</h3>
+                  <p>Systems that learn, adapt, and scale.</p>
+                </div>
+                <div class="timeline__item" data-animate>
+                  <div class="dot"></div>
+                  <div class="line"></div>
+                  <h3>Collaboration</h3>
+                  <p>Open process, clear communication, shared outcomes.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Expertise -->
+      <section id="expertise" class="section expertise">
+        <div class="container">
+          <div class="section__header">
+            <h2>Our Expertise</h2>
+            <p>End‑to‑end capability — strategy, design, and engineering.</p>
+          </div>
+          <div class="cards" data-parallax-group>
+            <article class="card card--service btn--magnetic">
+              <h3>Websites</h3>
+              <p>High‑performance marketing sites and premium brand experiences.</p>
+            </article>
+            <article class="card card--service btn--magnetic">
+              <h3>Web Applications</h3>
+              <p>Scalable, robust apps with modern architectures.</p>
+            </article>
+            <article class="card card--service btn--magnetic">
+              <h3>Mobile Applications</h3>
+              <p>Native‑feel mobile apps with beautiful UX.</p>
+            </article>
+            <article class="card card--service btn--magnetic">
+              <h3>AI Solutions</h3>
+              <p>Intelligent systems that augment decision‑making.</p>
+            </article>
+            <article class="card card--service btn--magnetic">
+              <h3>Automation</h3>
+              <p>Workflow orchestration and integrations that save time.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Team -->
+      <section id="team" class="section team">
+        <div class="container">
+          <div class="section__header">
+            <h2>Meet the Team</h2>
+            <p>Design‑led technologists with craft and care.</p>
+          </div>
+          <div class="profiles">
+            <article class="profile btn--magnetic">
+              <div class="avatar"></div>
+              <div class="meta">
+                <h3>Alex Carter</h3>
+                <p>Creative Director — Systems, motion, and narrative.</p>
+              </div>
+            </article>
+            <article class="profile btn--magnetic">
+              <div class="avatar"></div>
+              <div class="meta">
+                <h3>Rin Takahashi</h3>
+                <p>Lead Engineer — Web, mobile, and platform architecture.</p>
+              </div>
+            </article>
+            <article class="profile btn--magnetic">
+              <div class="avatar"></div>
+              <div class="meta">
+                <h3>Maya Singh</h3>
+                <p>ML Engineer — Applied AI and automation.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section projects">
+        <div class="container">
+          <div class="section__header">
+            <h2>Project Showcase</h2>
+            <p>Selected work across industries.</p>
+          </div>
+          <div class="masonry" data-parallax-group>
+            <a class="tile btn--magnetic" href="#" data-modal="project1">
+              <div class="tile__img"></div>
+              <div class="tile__overlay">
+                <h3>Neon Atlas</h3>
+                <p>Immersive product site — Design & Build</p>
+              </div>
+            </a>
+            <a class="tile btn--magnetic" href="#" data-modal="project2">
+              <div class="tile__img"></div>
+              <div class="tile__overlay">
+                <h3>Arcadia OS</h3>
+                <p>AI‑assisted dashboard — Engineering</p>
+              </div>
+            </a>
+            <a class="tile btn--magnetic" href="#" data-modal="project3">
+              <div class="tile__img"></div>
+              <div class="tile__overlay">
+                <h3>Halo Drive</h3>
+                <p>Mobile companion app — iOS & Android</p>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Modal for project video -->
+        <div id="projectModal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+          <div class="modal__backdrop" data-close></div>
+          <div class="modal__content">
+            <button class="modal__close" data-close aria-label="Close">×</button>
+            <div class="modal__media">
+              <video id="projectVideo" playsinline muted loop></video>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Testimonials -->
+      <section id="testimonials" class="section testimonials">
+        <div class="container">
+          <div class="section__header">
+            <h2>Testimonials</h2>
+            <p>Trusted by teams who care about quality.</p>
+          </div>
+          <div class="carousel">
+            <div class="carousel__track">
+              <article class="quote">
+                <blockquote>“A rare combination of taste and technical excellence.”</blockquote>
+                <div class="quote__meta">
+                  <span>Jordan Patel — Vertex Labs</span>
+                </div>
+              </article>
+              <article class="quote">
+                <blockquote>“They ship with craft. Every detail feels considered.”</blockquote>
+                <div class="quote__meta">
+                  <span>Eva Müller — North & Co.</span>
+                </div>
+              </article>
+              <article class="quote">
+                <blockquote>“Our product finally looks and performs like it should.”</blockquote>
+                <div class="quote__meta">
+                  <span>Liam O’Rourke — Vantage AI</span>
+                </div>
+              </article>
+            </div>
+            <div class="carousel__dots" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section contact">
+        <div class="container">
+          <div class="section__header section__header--center">
+            <h2>Let’s Build Something Amazing Together</h2>
+            <p>Tell us about your idea. We’ll get back within 1–2 days.</p>
+          </div>
+          <form id="contactForm" class="form" novalidate>
+            <div class="form__row">
+              <div class="field">
+                <input type="text" id="name" name="name" placeholder=" " required />
+                <label for="name">Your name</label>
+                <span class="focus-ring" aria-hidden="true"></span>
+              </div>
+              <div class="field">
+                <input type="email" id="email" name="email" placeholder=" " required />
+                <label for="email">Email</label>
+                <span class="focus-ring" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="field">
+              <input type="text" id="company" name="company" placeholder=" " />
+              <label for="company">Company (optional)</label>
+              <span class="focus-ring" aria-hidden="true"></span>
+            </div>
+            <div class="field">
+              <textarea id="message" name="message" placeholder=" " rows="5" required></textarea>
+              <label for="message">What are you building?</label>
+              <span class="focus-ring" aria-hidden="true"></span>
+            </div>
+            <div class="form__actions">
+              <button type="submit" class="btn btn--primary btn--ripple btn--magnetic">Send Message</button>
+            </div>
+          </form>
+          <footer class="footer">
+            <div class="social">
+              <a href="#" aria-label="Twitter" class="social__icon">TW</a>
+              <a href="#" aria-label="GitHub" class="social__icon">GH</a>
+              <a href="#" aria-label="LinkedIn" class="social__icon">IN</a>
+            </div>
+            <div class="legal">© <span id="year"></span> Studio Atlas. All rights reserved.</div>
+          </footer>
+        </div>
+      </section>
+    </div>
+
+    <script src="/assets/js/vendor/lenis.min.js"></script>
+    <script src="/assets/js/vendor/gsap.min.js"></script>
+    <script src="/assets/js/vendor/ScrollTrigger.min.js"></script>
+
+    <script src="/assets/js/theme.js" type="module"></script>
+    <script src="/assets/js/motion.js" type="module"></script>
+    <script src="/assets/js/hero.js" type="module"></script>
+    <script src="/assets/js/ui.js" type="module"></script>
+  </body>
+</html>
